@@ -1,0 +1,37 @@
+{
+  "name": "donationfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000 -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -p 3000 -H 127.0.0.1",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "setup-owner": "tsx scripts/setup-owner.ts",
+    "migrate": "tsx scripts/migrate-json-to-sqlite.ts",
+    "backup": "bash scripts/backup.sh",
+    "test:security": "bash scripts/run-security-tests.sh",
+    "seed-demo": "tsx scripts/seed-demo.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "fflate": "^0.8.3",
+    "next": "14.2.35",
+    "pdf-lib": "^1.17.1",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}
